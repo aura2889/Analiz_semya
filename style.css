@@ -341,3 +341,8 @@ main{max-width:780px;margin:auto;padding:6px 16px calc(110px + env(safe-area-ins
 .rb .cp{margin-left:8px;vertical-align:middle}
 .dn .cp{padding:4px 7px}
 @media print{.cp,.cprow{display:none!important}}
+
+/* длинные текстовые значения: переносим по словам, колонка остаётся узкой */
+.mx td.c.tx{min-width:96px;max-width:128px}
+.mx td.c.tx b{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;font-size:12px;line-height:1.25;font-weight:600;padding:2px 3px;text-align:center}
+.mx td.c.tx .dt{white-space:normal}

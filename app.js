@@ -381,7 +381,7 @@ function vMatrix(mid,ok){
    for(let i=0;i<N;i++){
     const x=r.arr[r.arr.length-1-i];
     if(!x){h+=`<td class="e ${i===0?'new':''}"></td>`;continue}
-    h+=`<td class="c ${stat(x)} ${i===0?'new':''}"><span class="dt">${fshort(x.d)}${multiLab&&x.lab?' · '+esc(x.lab[0]):''}</span><b>${val(x)}</b>${i===0?arrow(c):''}</td>`;
+    h+=`<td class="c ${stat(x)} ${i===0?'new':''}${typeof x.v==='string'&&x.v.length>12?' tx':''}"><span class="dt">${fshort(x.d)}${multiLab&&x.lab?' · '+esc(x.lab[0]):''}</span><b>${val(x)}</b>${i===0?arrow(c):''}</td>`;
    }
    h+='</tr>';
   });
